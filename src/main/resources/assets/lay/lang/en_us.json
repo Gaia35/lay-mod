@@ -1,0 +1,13 @@
+{
+	"key.category.lay.main": "Lay",
+	"key.lay.toggle": "Lay / Stand",
+	"screen.lay.config.title": "Lay Settings",
+	"screen.lay.config.open": "Lay...",
+	"screen.lay.config.key": "Key: %s",
+	"screen.lay.config.listening": "Press a key or mouse button... (Esc to cancel)",
+	"screen.lay.config.current": "Current lay key: %s",
+	"screen.lay.config.hint": "Click the key button, then press the new key or mouse button.",
+	"screen.lay.config.listening_hint": "Press the key or mouse button you want to use for lying down.",
+	"screen.lay.config.reset": "Reset to L",
+	"screen.lay.config.done": "Done"
+}

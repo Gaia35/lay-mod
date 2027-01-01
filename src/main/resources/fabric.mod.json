@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "lay",
+	"version": "${version}",
+	"name": "Lay",
+	"description": "Press a key to lie down like a sleeping player in a bed. Press it again to stand up. Smooth move, ships, jumps and falls work like Sit Button. Needs the mod on the server too.",
+	"authors": [
+		"Gaia35"
+	],
+	"contact": {},
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.lay.Lay"
+		],
+		"client": [
+			"com.lay.LayClient"
+		]
+	},
+	"mixins": [
+		"lay.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.10",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
